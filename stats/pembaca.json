@@ -726,6 +726,29 @@
     "cara-memilih-lampu-emergency": 0,
     "arti-angka-npk-pada-kemasan-pupuk": 0
    }
+  },
+  {
+   "tanggal": "2026-12-31",
+   "total": 6,
+   "artikel": {
+    "mengapa-lahan-gambut-mudah-terbakar": 0,
+    "telur-cokelat-vs-telur-putih": 0,
+    "sejarah-hari-guru-nasional-25-november": 0,
+    "cara-memilih-power-bank-aman": 1,
+    "menanam-cabai-di-musim-hujan": 0,
+    "bau-tanah-setelah-hujan-petrichor": 0,
+    "sejarah-hari-ibu-22-desember": 1,
+    "cara-memilih-jas-hujan-motor": 1,
+    "budikdamber-lele-kangkung-dalam-ember": 0,
+    "cara-aman-dari-sambaran-petir": 1,
+    "sejarah-hari-nusantara-deklarasi-djuanda": 0,
+    "cara-memilih-terminal-listrik-aman": 0,
+    "kulit-telur-untuk-pupuk-tanaman": 1,
+    "bau-apek-baju-saat-musim-hujan": 0,
+    "sejarah-hari-bela-negara-19-desember": 1,
+    "cara-memilih-lampu-emergency": 0,
+    "arti-angka-npk-pada-kemasan-pupuk": 0
+   }
   }
  ],
  "keterangan": "Angka kumulatif sejak penghitung dipasang (23 Nov 2026). Pembaca minggu ini = angka hari ini dikurangi angka 7 hari lalu. null = gagal dibaca."
